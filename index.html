@@ -17,7 +17,7 @@
 <script>
 (()=>{'use strict';
 // ใส่ URL เว็บไซต์เดิมทั้งสองรายการด้านล่าง
-const LINKS={manpower:'',equipment:''};
+const LINKS={manpower:'https://trigoth-manpowerboard.netlify.app/',equipment:'https://trigoth-inventory.pages.dev/'};
 const CONFIG={mission:{keys:['mission','customer','part','status'],required:['mission','customer','part'],unique:'mission'},supporter:{keys:['name','position','phone','email'],required:['name','position','phone','email']},safety:{keys:['equipment','detail','verify','expire'],required:['equipment','detail','verify','expire'],unique:'equipment'}};
 const state={};const storageKey=k=>'trigo_ftm_'+k+'_v1';
 for(const k of Object.keys(CONFIG)){try{const saved=JSON.parse(localStorage.getItem(storageKey(k)));state[k]=Array.isArray(saved)?saved:[]}catch(e){state[k]=[]}}
